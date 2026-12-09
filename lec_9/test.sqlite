@@ -1,5 +1,20 @@
+9-1
 BRCA1|81188
 TP53|10959
 MYC|5366
 EGFR|192608
 
+9-2
+G2|TP53|17|7676592|7687550|-
+G1|BRCA1|17|43044295|43125482|+
+
+9-3
+rs1|G1
+rs2|G2
+rs3|G4
+
+9-4
+S1|12.5|Liver|Healthy
+S2|15.0|Breast|Healthy
+S3|14.0|Liver|Tumor
+S4|1.2|Breast|Tumor
