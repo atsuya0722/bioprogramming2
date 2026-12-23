@@ -31,7 +31,7 @@ int main(void){
         }
     }
 
-     ofstream out("SIR.csv");
+    ofstream out("SIR.csv");
 
     if(!out){
         cerr << "Cannot open file" << endl;
