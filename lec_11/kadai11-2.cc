@@ -11,7 +11,7 @@ enum State{
 
 int main(void){
     /*beta:感染者からの感染確率　gamma:普通の免疫獲得率　delta:普通の死亡率　omega:RからSに戻る確率 epsilon:ワクチン接種の確率 zeta:未接種者に対するワクチン接種者の感染比率 eta:未接種者に対するワクチン接種者の死亡比率*/
-    double beta=0.3, gamma=0.05, delta=0.001, omega=0.1, epsilon=0.3, zeta=0.5, eta=0.1;
+    double beta=0.3, gamma=0.05, delta=0.001, omega=0.001, epsilon=0.3, zeta=0.1, eta=0.1;
     int N=50;
     vector<vector<int>> board(50,vector<int>(N,S));
     vector<vector<int>> next(50,vector<int>(N,S));
